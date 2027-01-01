@@ -8,6 +8,7 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Added
 
+- GitHub: pictures of the features in both repositories, in sections that open with a click.
 - 3D viewer: a menu with windows you can drag (camera, scoreboard, playback, event list, shot chart, boost pickups, kickoffs, player and team stats).
 - 3D viewer: timeline markers with counts, and timeline views for threat, possession, half control, third control and boost lead.
 - 3D viewer: a slider for the size of the menus, touch rings and field thirds.
