@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replay Copilot for Windows</title>
+<meta name="description" content="Live Rocket League stats while you play, and your replays sent for you. How to set up the Replay Copilot app.">
+<link rel="icon" href="favicon.ico">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;background:#1b1b1b;color:#d9d9d9;font:17px/1.6 system-ui,"Segoe UI",sans-serif}
+a{color:#6bbcff}a:hover{color:#fff}:focus-visible{outline:2px solid #4db2ff;outline-offset:3px}h1,h2,h3{color:#fff;line-height:1.2;margin:0}
+header{position:sticky;top:0;z-index:2;background:#1b1b1bf2;border-bottom:1px solid #383838}header div{max-width:960px;margin:auto;padding:12px 20px;display:flex;gap:4px 20px;align-items:center;flex-wrap:wrap}
+header b{color:#fff;letter-spacing:.04em;text-transform:uppercase;margin-right:auto}nav{display:flex;gap:4px 18px;flex-wrap:wrap}nav a{text-decoration:none;color:#c4c4c4;padding:4px 0}
+main{max-width:960px;margin:auto;padding:48px 20px}h1{font-size:clamp(32px,6vw,52px);text-transform:uppercase}.lead{font-size:20px;max-width:62ch}
+section{margin-top:56px}h2{font-size:28px;text-transform:uppercase;margin-bottom:16px}h2:after{content:"";display:block;width:48px;height:3px;margin-top:8px;background:linear-gradient(90deg,#4db2ff,transparent)}
+h3{font-size:20px;margin:32px 0 8px}p,ul{max-width:70ch}li{margin:6px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.cards div,details{background:#232323;border:1px solid #383838;border-radius:8px;padding:18px}.cards h3{margin:0 0 6px}.cards p{margin:0}
+.note{background:#232323;border-left:4px solid #ffcf5c;border-radius:6px;padding:14px 18px;max-width:none}.pic{display:block;max-width:720px;margin:16px 0}.pic img{display:block;width:100%;height:auto;border:1px solid #383838;border-radius:8px}.pic:hover img{border-color:#4db2ff}
+pre,.wide{overflow-x:auto}pre{background:#121212;border:1px solid #383838;border-radius:8px;padding:16px}code{font:15px Consolas,monospace;color:#fff;overflow-wrap:anywhere}pre code{overflow-wrap:normal}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #383838}details{margin:10px 0;padding:0 18px}summary{cursor:pointer;color:#fff;font-weight:600;padding:14px 0}details p{margin-top:0}
+footer{border-top:1px solid #383838;color:#a8a8a8;padding:28px 20px;text-align:center;font-size:15px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div><b>Replay Copilot</b><nav aria-label="On this page"><a href="#get">Get it</a><a href="#setup">Setup</a><a href="#sends">What gets sent</a><a href="#fixes">Fixes</a><a href="https://github.com/devmayer/replay-copilot">GitHub</a></nav></div></header>
+<main>
+<h1>Replay Copilot</h1>
+<p class="lead">A small, free Windows app that runs next to Rocket League. It shows live stats while you play, and sends your replays for you.</p>
+<section id="what"><h2>What it does</h2>
+<div class="cards">
+<div><h3>Live stats</h3><p>Score, boost, possession, speed and tips next to your game. They come from Rocket League's own Stats API and stay on your PC.</p></div>
+<div><h3>Sends your replays</h3><p>Press Save Replay and the app sends the file to 6mans.com, ballchasing, or both. Each one is off until you connect it.</p></div>
+<div><h3>Recent matches from Epic</h3><p>Lists your last 20 matches, even ones you never saved, and you pick which to upload. Optional, unofficial and not supported.</p></div>
+</div></section>
+
+<section id="get"><h2>Get it</h2>
+<p class="note"><b>The download is coming soon.</b> We're finishing a new version, and the pictures here show that one. Replay Copilot on 6mans.com is also only open to staff for now.</p>
+<p>You can build it yourself today. You need Windows and Python 3.14, and nothing else is installed.</p>
+<pre tabindex="0"><code>git clone https://github.com/devmayer/replay-copilot
+cd replay-copilot
+python helper\build.py</code></pre>
+<p>This makes <code>Replay Copilot.exe</code>. It's one file, with nothing to install.</p></section>
+
+<section id="setup"><h2>Set it up</h2>
+<p>The first time you open it, the app asks four questions. You can skip any of them and change them later under <b>Setup</b>.</p>
+<a class="pic" href="img/welcome.webp"><img src="img/welcome.webp" width="900" height="440" loading="lazy" alt="The welcome screen, with Start and Skip setup"></a>
+<h3>1. Epic Games (optional)</h3>
+<p>The app fetches your recent matches straight from Epic, so you never lose a game because you forgot to save it. Read the notice, tick the box, press <b>Connect Epic</b> and confirm on Epic's page.</p>
+<p>Epic's page warns that confirming gives full access to your account. That's because the app signs in the way Rocket League does. Only confirm if you just pressed the button in Replay Copilot yourself.</p>
+<a class="pic" href="img/epic.webp"><img src="img/epic.webp" width="900" height="700" loading="lazy" alt="The Epic step, with the notice and the box to tick"></a>
+<p>Your last matches are then on the app's main page.</p>
+<a class="pic" href="img/matches.webp"><img src="img/matches.webp" width="900" height="685" loading="lazy" alt="The list of recent matches, with boxes to tick"></a>
+<h3>2. ballchasing (optional)</h3>
+<p>Paste your key from ballchasing.com, and every match you save is also uploaded to your own account there.</p>
+<a class="pic" href="img/ballchasing.webp"><img src="img/ballchasing.webp" width="900" height="570" loading="lazy" alt="The ballchasing step"></a>
+<h3>3. 6mans.com</h3>
+<p>Press <b>Connect on 6mans.com</b>. On the website, press <b>Connect the app</b>, then <b>Open the app</b>. Check the name, and press <b>Yes, connect</b>.</p>
+<a class="pic" href="img/sixmans.webp"><img src="img/sixmans.webp" width="900" height="620" loading="lazy" alt="The 6mans.com step"></a>
+<h3>4. Live stats</h3>
+<p>Press <b>Turn it on</b>, then restart Rocket League if it's open. This changes one setting in Rocket League's Stats API file, and the app keeps a copy of the old one.</p>
+<a class="pic" href="img/live.webp"><img src="img/live.webp" width="900" height="640" loading="lazy" alt="The live stats step, with Turn it on"></a>
+<p>That's it. Leave the app open while you play.</p>
+<a class="pic" href="img/main.webp"><img src="img/main.webp" width="900" height="628" loading="lazy" alt="The app's main page, with the banner for a 6mans match at the top"></a></section>
+
+<section id="sends"><h2>What gets sent</h2>
+<div class="wide" tabindex="0"><table><tr><th>Place</th><th>What's sent</th></tr>
+<tr><td><b>6mans.com</b></td><td>Private and ranked matches. You can turn ranked off, and you pick who sees them. Until you pick, only you can</td></tr>
+<tr><td><b>ballchasing</b></td><td>Every match you save, to your own account</td></tr></table></div>
+<p>Only replays you save after connecting are sent, and your files stay on your PC. 6mans.com takes up to 100 replays in 24 hours. The app keeps the rest and sends them later.</p></section>
+
+<section id="private"><h2>What it touches</h2>
+<ul><li>It changes one Rocket League setting, and only when you press Turn it on. It never reads the game's memory.</li>
+<li>It never sees your Epic or Steam password. If you connect Epic, the sign-in is saved on your PC, locked to your Windows account, and never sent to 6mans.com.</li>
+<li>Its page opens at <code>127.0.0.1</code>, which only your PC can reach.</li>
+<li>Settings and logs are in <code>%LOCALAPPDATA%\Replay Copilot</code>. Keep the settings to yourself, because they hold your keys.</li></ul>
+<p>You can check all of this in <a href="https://github.com/devmayer/replay-copilot">the source code</a>.</p></section>
+
+<section id="fixes"><h2>Fixes</h2>
+<details><summary>The live page stays empty</summary><p>Press <b>Turn it on</b> in the app, then restart Rocket League. It reads that setting only when it starts.</p></details>
+<details><summary>I connected it, but it still says Connect</summary><p>The last step is in the app: press <b>Open the app</b> on the website, then say yes in the app. If nothing opens, start the app first.</p></details>
+<details><summary>My replays aren't showing up</summary><p>Press <b>Save Replay</b> after the game. Then check that the app is open and connected.</p></details>
+<details><summary>My antivirus blocks it</summary><p>The app is new and isn't signed, so some antivirus programs may block it. Don't turn your protection off. Members can upload replays on <a href="https://6mans.com/lab">6mans.com</a> instead. Only live stats need the app.</p></details>
+<details><summary>How do I remove it?</summary><p>Press <b>Quit</b>, then delete the file and the folder <code>%LOCALAPPDATA%\Replay Copilot</code>.</p></details>
+<p>Something else? <a href="https://github.com/devmayer/replay-copilot/issues">Report it on GitHub</a>.</p></section>
+</main>
+<footer>made by <a href="https://github.com/devmayer">devmayer</a> for <a href="https://6mans.com">6mans.com</a>. Not made by or connected to Psyonix, Epic Games or Microsoft.</footer>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 A small Windows app that runs next to Rocket League. It shows live stats while you play, and can send the replays you save to [6mans.com](https://6mans.com/lab). This is the app's full source, so you can see exactly what it does. The website's code isn't here.
 
+How to set it up, with pictures: **[devmayer.github.io/replay-copilot](https://devmayer.github.io/replay-copilot/)**
+
 ## What it does
 
 - **Live stats.** It reads the official Rocket League Stats API on your own PC: score, boost, speed, touches and events. Those numbers stay on your PC.
