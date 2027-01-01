@@ -10,6 +10,9 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 - Rank pictures, MMR and what each ranked match changed, in Recap, sessions and game lists.
 - Links to the same match on 6mans and on ballchasing.
+- Ranked ranks next to the 6mans ones, each with a graph and the newest results.
+- My games: separate stats for 6mans, ranked and everything else.
+- My stats: a wins minus losses graph, and the stats where opponents have the edge.
 - Kickoffs: a map from above and from the side, with ball speed, height and time to the ball.
 - Boost routes: a clearer map with a table.
 - Mechanics on match pages: clears, centers, aerial hits, kickoff first touches and epic saves.
