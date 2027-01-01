@@ -27,6 +27,7 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 ### Fixed
 
 - Brown boxes around stats.
+- Staff log: changes made by Claude said "Unknown".
 - The ball spun far too fast in the 3D player.
 
 ## App, unreleased
