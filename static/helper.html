@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replay Copilot</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<canvas id="net" data-bold="slow" aria-hidden="true"></canvas>
+<header><span class="brand"><img src="/lab.svg" alt="" width="30" height="30">Replay Copilot</span><span class="grow"></span><span class="light" id="light" role="status">Starting</span><button id="logs">Log</button><div id="qnote" role="status" hidden></div><a class="btn" id="home" href="https://6mans.com/" target="_blank" rel="noopener">6mans.com</a><button id="again">Setup</button><button id="quit">Quit</button></header>
+<main><div id="log" hidden></div><div id="welcome"></div><div id="setup"></div><div id="replays"></div><div id="picker"></div><div id="welnav"></div><div id="app"></div></main>
+<div id="tip" hidden></div>
+<script type="module" src="helper.js"></script>
+<script type="module" src="background.js"></script>
+</body>
+</html>
