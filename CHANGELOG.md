@@ -8,6 +8,8 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Added
 
+- Contact support: a form at the bottom of every page. The bot sends it to mayor on Discord.
+- Icons on buttons, on the website and under the bot's Discord messages.
 - Rank pictures, MMR and what each ranked match changed, in Recap, sessions and game lists.
 - Links to the same match on 6mans and on ballchasing.
 - Ranked ranks next to the 6mans ones, each with a graph and the newest results.
@@ -39,6 +41,8 @@ Being tested, not available yet.
 
 ### Added
 
+- Live match: up to 7 columns, and an Everything layout that shows every card.
+- Help: opens the support form with the app's version filled in.
 - Pick from your last 20 matches and send them, with a link to each place they went.
 - Choices for starting with Windows, and for whether closing the window quits the app.
 - A Windows notification when replays are sent or something goes wrong.
@@ -54,6 +58,7 @@ Being tested, not available yet.
 
 ### Fixed
 
+- Live match: cards use the full width of the window and line up, and their text shrinks instead of being cut off.
 - Playing back your last match.
 - Some replays from Epic weren't sent.
 
