@@ -2,6 +2,49 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com), and version numbers follow [Semantic Versioning](https://semver.org).
 
+This file covers the Windows app and [6mans.com](https://6mans.com). App versions have a number. Website updates have a date.
+
+## Website - 2027-01-01
+
+### Added
+
+- Rank pictures, MMR and what each ranked match changed, in Recap, sessions and game lists.
+- Links to the same match on 6mans and on ballchasing.
+- Kickoffs: a map from above and from the side, with ball speed, height and time to the ball.
+- Boost routes: a clearer map with a table.
+- Mechanics on match pages: clears, centers, aerial hits, kickoff first touches and epic saves.
+- Shot map with direction and height, and a table beside it.
+- Ranked Leaders, and comparing any two players.
+
+### Changed
+
+- 3D player: a bigger boost gauge at the bottom right, and everything on screen grows with the window.
+- Wins against losses shows two bars per stat.
+- What to work on has a new order, and no longer counts balls you won as mistakes.
+- The voice coach talks less by default.
+- The leaderboard shows one Discord join and one sign in when you aren't signed in.
+
+### Fixed
+
+- Brown boxes around stats.
+- The ball spun far too fast in the 3D player.
+
+## App, unreleased
+
+Being tested, not available yet.
+
+### Added
+
+- Pick from your last 20 matches and send them, with a link to each place they went.
+- Choices for starting with Windows, and for whether closing the window quits the app.
+- A Windows notification when replays are sent or something goes wrong.
+- More panels you can place on the live match page.
+
+### Fixed
+
+- Playing back your last match.
+- Some replays from Epic weren't sent.
+
 ## [1.0.0] - 2027-01-01
 
 First public version.
