@@ -43,6 +43,14 @@ Being tested, not available yet.
 - Choices for starting with Windows, and for whether closing the window quits the app.
 - A Windows notification when replays are sent or something goes wrong.
 - More panels you can place on the live match page.
+- When you finish a match and don't save the replay, the app offers to get it from Epic and sends it where it would have gone.
+- Icons on the buttons and headings.
+
+### Changed
+
+- New layout: one centered column with the live match at the top. Sending replays and the Epic list come after it.
+- The settings for each place are folded away until you open them. Log and Options slide in from the side.
+- The moving background stops during a match, and the app asks for less while its window is hidden.
 
 ### Fixed
 
