@@ -8,6 +8,9 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Added
 
+- 3D viewer: a menu with windows you can drag (camera, scoreboard, playback, event list, shot chart, boost pickups, kickoffs, player and team stats).
+- 3D viewer: timeline markers with counts, and timeline views for threat, possession, half control, third control and boost lead.
+- 3D viewer: a slider for the size of the menus, touch rings and field thirds.
 - Contact support: people who aren't signed in tick a Cloudflare box first, to keep spam out.
 - Contact support: a form at the bottom of every page. The bot sends it to mayor on Discord.
 - Icons on buttons, on the website and under the bot's Discord messages.
@@ -24,6 +27,7 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Changed
 
+- 3D viewer: near-black background, better lighting, sharper shadows and a sharper picture. Name tags and players are pills that show boost.
 - 3D player: a bigger boost gauge at the bottom right, and everything on screen grows with the window.
 - Wins against losses shows two bars per stat.
 - What to work on has a new order, and no longer counts balls you won as mistakes.
