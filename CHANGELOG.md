@@ -8,6 +8,7 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Added
 
+- Contact support: people who aren't signed in tick a Cloudflare box first, to keep spam out.
 - Contact support: a form at the bottom of every page. The bot sends it to mayor on Discord.
 - Icons on buttons, on the website and under the bot's Discord messages.
 - Rank pictures, MMR and what each ranked match changed, in Recap, sessions and game lists.
