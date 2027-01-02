@@ -8,6 +8,9 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Added
 
+- Match pages: the stats beside the 3D view can be dragged wider or narrower.
+- Match pages on 6mans.com: everyone's rank before and after a ranked match, sent by the app when Epic is connected.
+- App: one big button that gets your recent matches from Epic and uploads them.
 - 3D viewer: a row of buttons along the top that opens every window in one click.
 - 3D viewer: boost meters for all players, open from the start together with the camera settings.
 - 3D viewer: trails behind supersonic cars.
@@ -32,7 +35,9 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Changed
 
-- 3D viewer: the ball is drawn larger, and the menus are 130% by default.
+- 3D viewer: the ball keeps its size next to the cars from far away, with a slider to change it. The menus are 115% by default.
+- Players page: smaller cards, highlights and sorting, and one Leaders tab for 6mans and ranked.
+- 3D viewer: Highlights, Copy link and Stats are in the top row, which uses the full width.
 - 3D viewer: new windows open in free space and in front. When there's no room, the one used longest ago closes.
 - 3D viewer: new, softer sounds for hits, goals, demos and boost.
 - 3D viewer: near-black background, better lighting, sharper shadows and a sharper picture. Name tags and players are pills that show boost.
@@ -44,7 +49,10 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Fixed
 
+- 3D viewer: cars no longer surge back and forth, and demoed cars disappear until they're back.
 - Brown boxes around stats.
+- App: closing the window quits at once. Before, its icon stayed by the clock for several seconds.
+- Session pages: the goals map collapsed on wide screens.
 - Staff log: changes made by Claude said "Unknown".
 - The ball spun far too fast in the 3D player.
 
