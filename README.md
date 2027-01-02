@@ -8,7 +8,7 @@ How to set it up, with pictures: **[devmayer.github.io/replay-copilot](https://d
 
 ![Live stats while you play](docs/img/readme/live.webp)
 
-Click a section to open it. The matches and names in these pictures are made up or swapped, and the live page is a recorded match played back. They show version 1.5.0, which is being tested. The code here is still 1.0.0.
+Click a section to open it. The matches and names in these pictures are made up or swapped, and the live page is a recorded match played back. They show version 1.5.2, which is being tested. The code here is still 1.0.0.
 
 <details>
 <summary><b>Live stats while you play</b></summary>

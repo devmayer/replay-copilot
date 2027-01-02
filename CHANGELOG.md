@@ -8,6 +8,8 @@ This file covers the Windows app and [6mans.com](https://6mans.com). App version
 
 ### Added
 
+- 6mans.com: no more account codes where a player's name should be.
+- App guide: new pictures, more than twice as sharp, showing version 1.5.2.
 - Match pages: the stats beside the 3D view can be dragged wider or narrower.
 - Match pages on 6mans.com: everyone's rank before and after a ranked match, sent by the app when Epic is connected.
 - App: one big button that gets your recent matches from Epic and uploads them.
